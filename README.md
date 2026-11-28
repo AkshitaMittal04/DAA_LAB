@@ -3,7 +3,7 @@
 
 [Program 2- WAP to check whether a number is positive negative or zero.](#Program-2)
 
-[Program 4- WAP to import the math module and find square root, power, factorial of a number.](#Program-3)
+[Program 3- WAP to import the math module and find square root, power, factorial of a number.](#Program-3)
 
 [Program 4- Write a program to show linear search in python.](#Program-4)
 
@@ -53,8 +53,25 @@ else:
 ```
 <img width="443" height="217" alt="image" src="https://github.com/user-attachments/assets/af9caab1-47f5-4446-a154-e04d68ca1fef" />
 
+## Program-3
+```
+import math
 
-## Program-1
+num = int(input("Enter a number: "))
+
+# Finding square root
+print("Square root:", math.sqrt(num))
+
+# Finding power (num raised to 2)
+print("Power:", math.pow(num, 2))
+
+# Finding factorial
+print("Factorial:", math.factorial(num))
+```
+<img width="570" height="242" alt="image" src="https://github.com/user-attachments/assets/8d8390a3-96db-45a6-86ed-6543858435a2" />
+
+
+## Program-4
 ```
 def linear_search(arr, target):
     for i in range(len(arr)):
@@ -73,7 +90,7 @@ if result != -1:
 else:
     print("Element not found")
 ```
-## Program-2
+## Program-5
 ```
 def binary_search(arr,key):
     low=0
