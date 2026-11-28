@@ -201,6 +201,27 @@ print("Sorted Array:", arr)
 ```
 <img width="563" height="193" alt="image" src="https://github.com/user-attachments/assets/5137a3dd-a787-40ff-b4a5-d942f2e9a39c" />
 
+## Program-9
+```
+def quick_sort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    pivot = arr[-1]
+
+    left = [x for x in arr[:-1] if x <= pivot]
+    right = [x for x in arr[:-1] if x > pivot]
+
+    return quick_sort(left) + [pivot] + quick_sort(right)
+
+
+arr = [10, 7, 8, 9, 1, 5]
+
+sorted_arr = quick_sort(arr)
+
+print("Sorted Array:", sorted_arr)
+
+```
 ## Program-10
 ```
 import matplotlib.pyplot as plt
