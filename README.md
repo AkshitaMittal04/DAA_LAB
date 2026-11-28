@@ -115,6 +115,7 @@ if result!=-1:
 else:
     print("Element not found")
 ```
+<img width="607" height="168" alt="image" src="https://github.com/user-attachments/assets/e9748128-006c-4021-a1d8-b429d8a5292a" />
 
 ## Program-6
 ```
@@ -136,6 +137,26 @@ print("Sorted Array:", arr)
 
 ```
 <img width="468" height="185" alt="image" src="https://github.com/user-attachments/assets/0583df04-9aa2-4d8f-98d4-0e10f085220a" />
+
+## Program-7
+```
+arr = [64, 25, 12, 22, 11]
+
+n = len(arr)
+
+for i in range(n):
+    min_index = i
+
+    for j in range(i + 1, n):
+        if arr[j] < arr[min_index]:
+            min_index = j
+
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+
+print("Sorted Array:", arr)
+
+```
+<img width="495" height="245" alt="image" src="https://github.com/user-attachments/assets/61cc3193-7014-4821-b820-3909de33d651" />
 
 ## Program-10
 ```
