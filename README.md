@@ -1,7 +1,21 @@
 ## INDEX
-[Program 1- Write a program to show linear search in python.](#Program-1)
+[Program 1- WAP to print numbers from 1 to 10.](#Program-1)
 
-[Program 2- Write a program to show binary search in python.](#Program-2)
+[Program 2- WAP to check whether a number is positive negative or zero.](#Program-2)
+
+[Program 4- WAP to import the math module and find square root, power, factorial of a number.](#Program-3)
+
+[Program 4- Write a program to show linear search in python.](#Program-4)
+
+[Program 5- Write a program to show binary search in python.](#Program-5)
+
+[Program 6- WAP to sort an array using Insertion Sort Algorithm.](#Program-6)
+
+[Program 7- WAP to sort an array using Selection Sort Algorithm.](#Program-7)
+
+[Program 8- WAP to sort an array using Merge Sort Algorithm.](#Program-8)
+
+[Program 9- WAP to sort an array using Quick Sort Algorithm.](#Program-9)
 
 [Program 10- Write a Python program to plot a line graph using the given x and y values.](Program-10)
 
