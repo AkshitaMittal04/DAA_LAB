@@ -39,6 +39,20 @@ for i in range(1, 11):
 ```
 <img width="415" height="325" alt="image" src="https://github.com/user-attachments/assets/95fcc995-7e9a-4d6c-af7f-27a92bdd95ed" />
 
+## Program-2
+```
+num = int(input("Enter a number: "))
+
+if num > 0:
+    print("Positive number")
+elif num < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+```
+<img width="443" height="217" alt="image" src="https://github.com/user-attachments/assets/af9caab1-47f5-4446-a154-e04d68ca1fef" />
+
 
 ## Program-1
 ```
