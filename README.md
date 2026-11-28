@@ -30,6 +30,16 @@
 [Program-15 Write a Python program to demonstrate square root time complexity.](Program-15)
 
 
+
+## Program-1
+```
+for i in range(1, 11):
+    print(i)
+
+```
+<img width="415" height="325" alt="image" src="https://github.com/user-attachments/assets/95fcc995-7e9a-4d6c-af7f-27a92bdd95ed" />
+
+
 ## Program-1
 ```
 def linear_search(arr, target):
