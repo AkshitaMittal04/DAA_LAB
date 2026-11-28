@@ -113,6 +113,28 @@ if result!=-1:
 else:
     print("Element not found")
 ```
+
+## Program-6
+```
+arr = [5, 2, 4, 1, 3]
+
+n = len(arr)
+
+for i in range(1, n):
+    key = arr[i]
+    j = i - 1
+
+    while j >= 0 and arr[j] > key:
+        arr[j + 1] = arr[j]
+        j = j - 1
+
+    arr[j + 1] = key
+
+print("Sorted Array:", arr)
+
+```
+<img width="468" height="185" alt="image" src="https://github.com/user-attachments/assets/0583df04-9aa2-4d8f-98d4-0e10f085220a" />
+
 ## Program-10
 ```
 import matplotlib.pyplot as plt
