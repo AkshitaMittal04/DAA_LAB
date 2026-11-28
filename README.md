@@ -90,6 +90,8 @@ if result != -1:
 else:
     print("Element not found")
 ```
+<img width="452" height="133" alt="image" src="https://github.com/user-attachments/assets/8345146e-d222-478d-8d57-42a3a07258c4" />
+
 ## Program-5
 ```
 def binary_search(arr,key):
