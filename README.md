@@ -323,8 +323,84 @@ i = 1
 while i * i <= n:
     i += 1
 ```
+## Program-16
+```
+arr = [4, 2, 2, 8, 3, 3, 1]
 
+max_val = max(arr)
 
+count = [0] * (max_val + 1)
+
+# Count the frequency of each element
+for num in arr:
+    count[num] += 1
+
+# Create the sorted array
+sorted_arr = []
+
+for i in range(len(count)):
+    for j in range(count[i]):
+        sorted_arr.append(i)
+
+print("Sorted Array:", sorted_arr)
+```
+## Program-17
+```
+# Creating an unweighted graph using adjacency list
+
+graph = {
+    'A': ['B', 'C'],
+    'B': ['A', 'D', 'E'],
+    'C': ['A', 'D'],
+    'D': ['B', 'C'],
+    'E': ['B']
+}
+
+# Display the graph
+print("Unweighted Graph:")
+
+for node in graph:
+    print(node, "->", graph[node])
+```
+## Program-18
+```
+# Creating a weighted undirected graph
+
+graph = {
+    'A': [('B', 5), ('C', 3)],
+    'B': [('A', 5), ('D', 2)],
+    'C': [('A', 3), ('D', 4)],
+    'D': [('B', 2), ('C', 4)]
+}
+
+# Displaying the graph
+print("Weighted Undirected Graph:")
+
+for node in graph:
+    print(node, "->", graph[node])
+
+```
+## Program-19
+```
+# Creating a directed weighted graph
+
+graph = {
+    'A': [('B', 5), ('C', 3)],
+    'B': [('D', 2)],
+    'C': [('D', 4)],
+    'D': []
+}
+
+# Displaying the graph
+print("Directed Weighted Graph:")
+
+for node in graph:
+    print(node, "->", graph[node])
+```
+
+## Program-20
+```
+```
 
 
 
