@@ -43,6 +43,8 @@
 
 [Program-22 Write a python program to implement the Fractional Knapsack problem using the Greedy Approach.](#Program-22)
 
+[Program-23 Write a Python program to plot multiple graphs using Matplotlib.](#Program-23)
+
 
 
 ## Program-1
@@ -511,6 +513,32 @@ result = fractional_knapsack(weights, values, capacity)
 print("Maximum Value:", result)
 ```
 <img width="437" height="192" alt="image" src="https://github.com/user-attachments/assets/9539451b-0165-4ecb-b80b-6e6b37ea6f23" />
+
+## Program-23
+```
+import matplotlib.pyplot as plt
+import math
+
+x = [1, 2, 3, 4, 5]
+
+y1 = [math.log(i) for i in x]
+y2 = [i for i in x]
+y3 = [i * math.log(i) for i in x]
+y4 = [i * i for i in x]
+
+plt.plot(x, y1, marker='o')
+plt.plot(x, y2, marker='o')
+plt.plot(x, y3, marker='o')
+plt.plot(x, y4, marker='o')
+
+plt.title("Line Graph")
+plt.xlabel("X-axis")
+plt.ylabel("Y-axis")
+plt.grid(True)
+
+plt.show()
+```
+<img width="796" height="645" alt="image" src="https://github.com/user-attachments/assets/407bb0f0-16ab-4cb0-8e1a-7b29f0cb7f1b" />
 
 
 
