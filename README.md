@@ -47,6 +47,8 @@
 
 [Program-24 Write a Python program to find the memory usage of a program using the tracemalloc module.](#Program-24)
 
+[Program-25 Write a Python program to implement a C-like array with insertion and deletion operations.](#Program-25)
+
 
 
 ## Program-1
@@ -562,6 +564,27 @@ print("Peak Memory:", peak, "bytes")
 tracemalloc.stop()
 ```
 <img width="535" height="223" alt="image" src="https://github.com/user-attachments/assets/a696acd6-63aa-47e1-ad64-2be1420d23f4" />
+
+## Program-25
+```
+# C-Like Array in Python
+
+MAX = 10
+arr = [0] * MAX
+
+n = 5
+
+arr[0] = 10
+arr[1] = 20
+arr[2] = 30
+arr[3] = 40
+arr[4] = 50
+
+for i in range(n):
+    print(arr[i])
+```
+<img width="357" height="240" alt="image" src="https://github.com/user-attachments/assets/959c1ecf-0db7-4fa0-92f3-34570c1b1436" />
+
 
 
 
