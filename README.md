@@ -409,7 +409,109 @@ for node in graph:
 
 ## Program-20
 ```
+# Fibonacci Series using Dynamic Programming
+
+def fibonacci(n):
+    dp = [0] * (n + 1)
+
+    dp[0] = 0
+
+    if n > 0:
+        dp[1] = 1
+
+    for i in range(2, n + 1):
+        dp[i] = dp[i - 1] + dp[i - 2]
+
+    return dp
+
+
+n = int(input("Enter the number of terms: "))
+
+result = fibonacci(n)
+
+print("Fibonacci Series:")
+
+for i in range(n):
+    print(result[i], end=" ")
 ```
+<img width="435" height="187" alt="image" src="https://github.com/user-attachments/assets/795177ea-4bbc-4281-a81d-cd44c91c2a90" />
+
+## Program-21
+```
+# 0/1 Knapsack using Greedy Approach
+
+def knapsack(weights, values, capacity):
+    n = len(weights)
+
+    items = []
+
+    for i in range(n):
+        ratio = values[i] / weights[i]
+        items.append((ratio, weights[i], values[i]))
+
+    # Sort items by value/weight ratio
+    items.sort(reverse=True)
+
+    total_value = 0
+    total_weight = 0
+
+    for ratio, weight, value in items:
+        if total_weight + weight <= capacity:
+            total_weight += weight
+            total_value += value
+
+    return total_value
+
+
+weights = [10, 20, 30]
+values = [60, 100, 120]
+capacity = 50
+
+result = knapsack(weights, values, capacity)
+
+print("Maximum Value:", result)
+```
+<img width="356" height="183" alt="image" src="https://github.com/user-attachments/assets/bcfe51b1-293c-49aa-8608-65a7a8460e23" />
+
+## Program-22
+```
+# Fractional Knapsack using Greedy Approach
+
+def fractional_knapsack(weights, values, capacity):
+    n = len(weights)
+
+    items = []
+
+    for i in range(n):
+        ratio = values[i] / weights[i]
+        items.append((ratio, weights[i], values[i]))
+
+    # Sort items by value/weight ratio
+    items.sort(reverse=True)
+
+    total_value = 0
+
+    for ratio, weight, value in items:
+        if capacity >= weight:
+            capacity -= weight
+            total_value += value
+        else:
+            total_value += ratio * capacity
+            break
+
+    return total_value
+
+
+weights = [10, 20, 30]
+values = [60, 100, 120]
+capacity = 50
+
+result = fractional_knapsack(weights, values, capacity)
+
+print("Maximum Value:", result)
+```
+<img width="437" height="192" alt="image" src="https://github.com/user-attachments/assets/9539451b-0165-4ecb-b80b-6e6b37ea6f23" />
+
 
 
 
