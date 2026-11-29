@@ -51,7 +51,9 @@
 
 [Program-26 Write a Python program to demonstrate Class Methods and Static Methods.](#Program-26)
 
+[Program-27 Write a Python program to demonstrate the difference between Class Method and Static Method.](#Program-27)
 
+[Program-28 Write a Python program to implement Dijkstra's Algorithm to find the shortest path in a weighted graph.](#Program-28)
 
 ## Program-1
 ```
@@ -619,4 +621,82 @@ print(person2.age)
 print(Person.isAdult(22))
 ```
 <img width="416" height="267" alt="image" src="https://github.com/user-attachments/assets/b1f078f0-1c67-48c6-a00b-a25f798ff222" />
+
+## Program-27
+```
+class test:
+    a = 20
+
+    def __init__(self, x):
+        self.a = x
+
+    @classmethod
+    def clsTest(cls):
+        print("class", cls.a)
+        cls.a = 90
+
+    @staticmethod
+    def stTest():
+        a = 10
+        print("static", a)
+
+
+print("out", test.a)
+
+t1 = test(50)
+t1.a = 40
+
+t1.stTest()
+test.clsTest()
+test.stTest()
+
+print("out", test.a)
+```
+<img width="347" height="275" alt="image" src="https://github.com/user-attachments/assets/05ac842b-7a11-4c82-a643-02be78caa61e" />
+
+## Program -28
+```
+import heapq
+
+def dijkstra(graph, start):
+    distances = {node: float('inf') for node in graph}
+    distances[start] = 0
+
+    pq = [(0, start)]
+
+    while pq:
+        dist, node = heapq.heappop(pq)
+
+        if dist > distances[node]:
+            continue
+
+        for neighbour, weight in graph[node]:
+            new_dist = dist + weight
+
+            if new_dist < distances[neighbour]:
+                distances[neighbour] = new_dist
+                heapq.heappush(pq, (new_dist, neighbour))
+
+    return distances
+
+
+graph = {
+    'A': [('B', 4), ('C', 2)],
+    'B': [('A', 4), ('C', 1), ('D', 5)],
+    'C': [('A', 2), ('B', 1), ('D', 8)],
+    'D': [('B', 5), ('C', 8)]
+}
+
+start = 'A'
+
+result = dijkstra(graph, start)
+
+print("Shortest distances from", start)
+
+for node, distance in result.items():
+    print(node, ":", distance)
+```
+<img width="451" height="265" alt="image" src="https://github.com/user-attachments/assets/99b13429-53be-49f8-a0ad-81ddd0676767" />
+
+
 
