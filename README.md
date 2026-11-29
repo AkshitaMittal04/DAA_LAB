@@ -45,6 +45,8 @@
 
 [Program-23 Write a Python program to plot multiple graphs using Matplotlib.](#Program-23)
 
+[Program-24 Write a Python program to find the memory usage of a program using the tracemalloc module.](#Program-24)
+
 
 
 ## Program-1
@@ -540,6 +542,26 @@ plt.show()
 ```
 <img width="796" height="645" alt="image" src="https://github.com/user-attachments/assets/407bb0f0-16ab-4cb0-8e1a-7b29f0cb7f1b" />
 
+## Program-24
+```
+import tracemalloc
+
+# Start tracing memory
+tracemalloc.start()
+
+# Program
+a = [i for i in range(100000)]
+
+# Get current and peak memory usage
+current, peak = tracemalloc.get_traced_memory()
+
+print("Current Memory:", current, "bytes")
+print("Peak Memory:", peak, "bytes")
+
+# Stop tracing memory
+tracemalloc.stop()
+```
+<img width="535" height="223" alt="image" src="https://github.com/user-attachments/assets/a696acd6-63aa-47e1-ad64-2be1420d23f4" />
 
 
 
