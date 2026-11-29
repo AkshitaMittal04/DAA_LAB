@@ -323,6 +323,8 @@ i = 1
 while i * i <= n:
     i += 1
 ```
+<img width="286" height="201" alt="image" src="https://github.com/user-attachments/assets/ddeae4f4-4502-459b-bf4c-82caad78f227" />
+
 ## Program-16
 ```
 arr = [4, 2, 2, 8, 3, 3, 1]
@@ -344,6 +346,8 @@ for i in range(len(count)):
 
 print("Sorted Array:", sorted_arr)
 ```
+<img width="542" height="237" alt="image" src="https://github.com/user-attachments/assets/67fd558a-54b1-4bce-9ca6-b684699bc962" />
+
 ## Program-17
 ```
 # Creating an unweighted graph using adjacency list
@@ -362,6 +366,8 @@ print("Unweighted Graph:")
 for node in graph:
     print(node, "->", graph[node])
 ```
+<img width="330" height="296" alt="image" src="https://github.com/user-attachments/assets/f580284f-a602-4c38-bf7a-94cf1c182733" />
+
 ## Program-18
 ```
 # Creating a weighted undirected graph
