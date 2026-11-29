@@ -397,6 +397,7 @@ print("Directed Weighted Graph:")
 for node in graph:
     print(node, "->", graph[node])
 ```
+<img width="378" height="217" alt="image" src="https://github.com/user-attachments/assets/f42c79f8-40e7-4090-bbdd-1ebb74eb6b8a" />
 
 ## Program-20
 ```
