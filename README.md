@@ -49,6 +49,8 @@
 
 [Program-25 Write a Python program to implement a C-like array with insertion and deletion operations.](#Program-25)
 
+[Program-26 Write a Python program to demonstrate Class Methods and Static Methods.](#Program-26)
+
 
 
 ## Program-1
@@ -586,5 +588,35 @@ for i in range(n):
 <img width="357" height="240" alt="image" src="https://github.com/user-attachments/assets/959c1ecf-0db7-4fa0-92f3-34570c1b1436" />
 
 
+## Program-26
+```
+from datetime import date
 
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    # Class Method
+    @classmethod
+    def fromBirthYear(cls, name, year):
+        return cls(name, date.today().year - year)
+
+    # Static Method
+    @staticmethod
+    def isAdult(age):
+        return age > 18
+
+
+person1 = Person('mayank', 21)
+
+person2 = Person.fromBirthYear('mayank', 1996)
+
+print(person1.age)
+print(person2.age)
+
+# Print the result
+print(Person.isAdult(22))
+```
+<img width="416" height="267" alt="image" src="https://github.com/user-attachments/assets/b1f078f0-1c67-48c6-a00b-a25f798ff222" />
 
