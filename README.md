@@ -56,6 +56,11 @@
 [Program-28 Write a Python program to implement Dijkstra's Algorithm to find the shortest path in a weighted graph.](#Program-28)
 
 [Program-29  Write a Python program to implement Bellman-Ford Algorithm to find the shortest path in a weighted graph.](#Program-29)
+
+[Program-30 Write a Python program to implement Prim's Algorithm to find the Minimum Spanning Tree (MST) of a weighted undirected graph.](#Program-30)
+
+[Program-31 Write a Python program to implement Kruskal's Algorithm to find the Minimum Spanning Tree (MST) of a weighted undirected graph.](#Program-31)
+
 ## Program-1
 ```
 for i in range(1, 11):
@@ -743,5 +748,116 @@ source = 0
 bellman_ford(vertices, edges, source)
 ```
 <img width="580" height="285" alt="image" src="https://github.com/user-attachments/assets/09504f59-fc0b-464b-ab29-748fb2b5b20d" />
+
+## Program-30
+```
+# Prim's Algorithm
+
+import heapq
+
+def prim(graph, start):
+    visited = set()
+    mst = []
+    min_heap = [(0, start, None)]
+    total_cost = 0
+
+    while min_heap:
+        weight, node, parent = heapq.heappop(min_heap)
+
+        if node in visited:
+            continue
+
+        visited.add(node)
+
+        if parent is not None:
+            mst.append((parent, node, weight))
+            total_cost += weight
+
+        for neighbour, w in graph[node]:
+            if neighbour not in visited:
+                heapq.heappush(min_heap, (w, neighbour, node))
+
+    print("Minimum Spanning Tree:")
+    for u, v, w in mst:
+        print(u, "-", v, ":", w)
+
+    print("Total Minimum Cost:", total_cost)
+
+
+graph = {
+    'A': [('B', 2), ('C', 3)],
+    'B': [('A', 2), ('C', 1), ('D', 4)],
+    'C': [('A', 3), ('B', 1), ('D', 5)],
+    'D': [('B', 4), ('C', 5)]
+}
+
+prim(graph, 'A')
+```
+<img width="341" height="197" alt="image" src="https://github.com/user-attachments/assets/515e5c49-4f3b-4176-91d8-336bcf29de63" />
+
+## Program-31
+```
+# Kruskal's Algorithm
+
+def find(parent, i):
+    if parent[i] != i:
+        parent[i] = find(parent, parent[i])
+    return parent[i]
+
+
+def union(parent, rank, x, y):
+    xroot = find(parent, x)
+    yroot = find(parent, y)
+
+    if rank[xroot] < rank[yroot]:
+        parent[xroot] = yroot
+    elif rank[xroot] > rank[yroot]:
+        parent[yroot] = xroot
+    else:
+        parent[yroot] = xroot
+        rank[xroot] += 1
+
+
+def kruskal(vertices, edges):
+    edges.sort()
+
+    parent = [i for i in range(vertices)]
+    rank = [0] * vertices
+
+    mst = []
+    total_cost = 0
+
+    for weight, u, v in edges:
+        x = find(parent, u)
+        y = find(parent, v)
+
+        if x != y:
+            mst.append((u, v, weight))
+            total_cost += weight
+            union(parent, rank, x, y)
+
+    print("Minimum Spanning Tree:")
+
+    for u, v, weight in mst:
+        print(u, "-", v, ":", weight)
+
+    print("Total Minimum Cost:", total_cost)
+
+
+vertices = 4
+
+edges = [
+    (2, 0, 1),
+    (3, 0, 2),
+    (1, 1, 2),
+    (4, 1, 3),
+    (5, 2, 3)
+]
+
+kruskal(vertices, edges)
+```
+<img width="428" height="227" alt="image" src="https://github.com/user-attachments/assets/8310d5ea-431f-4d92-9c3e-38d437c86253" />
+
+
 
 
