@@ -33,6 +33,16 @@
 
 [Program-17 Write a python program to design an unweighted graph.](#Program-17)
 
+[Program-18 Write a python program to demonstrate weighted, undirected graph.](#Program-18)
+
+[Program-19 Write a python program to demonstrate directed, weighted graph.](#Program-19)
+
+[Program-20 Write a python program to implement Fibonacci series using Dynamic Programming.](#Program-20)
+
+[Program-21 Write a python program to implement 0/1 knapsack Problen using Greedy Approach.](#Program-21)
+
+[Program-22 Write a python program to implement the Fractional Knapsack problem using the Greedy Approach.](#Program-22)
+
 
 
 ## Program-1
