@@ -380,6 +380,8 @@ for node in graph:
     print(node, "->", graph[node])
 
 ```
+<img width="430" height="250" alt="image" src="https://github.com/user-attachments/assets/764cf660-0ca7-4835-bc59-264f9dbe82eb" />
+
 ## Program-19
 ```
 # Creating a directed weighted graph
