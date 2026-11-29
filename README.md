@@ -55,6 +55,7 @@
 
 [Program-28 Write a Python program to implement Dijkstra's Algorithm to find the shortest path in a weighted graph.](#Program-28)
 
+[Program-29  Write a Python program to implement Bellman-Ford Algorithm to find the shortest path in a weighted graph.](#Program-29)
 ## Program-1
 ```
 for i in range(1, 11):
@@ -698,5 +699,49 @@ for node, distance in result.items():
 ```
 <img width="451" height="265" alt="image" src="https://github.com/user-attachments/assets/99b13429-53be-49f8-a0ad-81ddd0676767" />
 
+## Program-29
+```
+# Bellman-Ford Algorithm
+
+def bellman_ford(vertices, edges, source):
+
+    dist = [float('inf')] * vertices
+    dist[source] = 0
+
+    # Relax all edges V-1 times
+    for i in range(vertices - 1):
+        for u, v, w in edges:
+            if dist[u] != float('inf') and dist[u] + w < dist[v]:
+                dist[v] = dist[u] + w
+
+    # Check for negative weight cycle
+    for u, v, w in edges:
+        if dist[u] != float('inf') and dist[u] + w < dist[v]:
+            print("Negative weight cycle detected")
+            return
+
+    print("Vertex Distance from Source")
+    for i in range(vertices):
+        print(i, "\t", dist[i])
+
+
+vertices = 5
+
+edges = [
+    (0, 1, -1),
+    (0, 2, 4),
+    (1, 2, 3),
+    (1, 3, 2),
+    (1, 4, 2),
+    (3, 2, 5),
+    (3, 1, 1),
+    (4, 3, -3)
+]
+
+source = 0
+
+bellman_ford(vertices, edges, source)
+```
+<img width="580" height="285" alt="image" src="https://github.com/user-attachments/assets/09504f59-fc0b-464b-ab29-748fb2b5b20d" />
 
 
